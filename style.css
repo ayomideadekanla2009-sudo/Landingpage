@@ -22,11 +22,7 @@
 }
 
 
-.b{
-    display: flex;
-    gap: 25px;
-    padding: 25px;
-}
+
 .ios{
         background-color: rgb(138, 222, 138);
     padding: 10px 20px 10px 20px;
